@@ -1,0 +1,53 @@
+{
+    "entity": "event",
+    "account_id": "acc_QUebrH5CAILoLj",
+    "event": "payment.authorized",
+    "contains": [
+        "payment"
+    ],
+    "payload": {
+        "payment": {
+            "entity": {
+                "id": "pay_RCgkj5In6Mpg8e",
+                "entity": "payment",
+                "amount": 49900,
+                "currency": "INR",
+                "status": "authorized",
+                "order_id": "order_RCgkWrhqc3it3y",
+                "invoice_id": null,
+                "international": false,
+                "method": "upi",
+                "amount_refunded": 0,
+                "refund_status": null,
+                "captured": false,
+                "description": "pro - ShareKit Plan",
+                "card_id": null,
+                "bank": null,
+                "wallet": null,
+                "vpa": "success@razorpay",
+                "email": "gaurav.kumar@example.com",
+                "contact": "+919000090000",
+                "notes": {
+                    "user": "685e57882e9f013b506296a6",
+                    "plan": "682205cebf55774716b467eb"
+                },
+                "fee": null,
+                "tax": null,
+                "error_code": null,
+                "error_description": null,
+                "error_source": null,
+                "error_step": null,
+                "error_reason": null,
+                "acquirer_data": {
+                    "rrn": "125161866194",
+                    "upi_transaction_id": "A9993EEEC48B06B6D4161FCF459D1D90"
+                },
+                "created_at": 1756806380,
+                "upi": {
+                    "vpa": "success@razorpay"
+                }
+            }
+        }
+    },
+    "created_at": 1756806380
+}
